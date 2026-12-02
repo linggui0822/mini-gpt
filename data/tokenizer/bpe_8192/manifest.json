@@ -1,0 +1,39 @@
+{
+  "source": "data/pretraining/fineweb/corpus/train/pilot.parquet",
+  "source_sha256": "9b75d722c6bcb96d22009711cda98a1806f24e4ed1b6275271fc8737cf8e110a",
+  "documents": 14670,
+  "training_parameters": {
+    "algorithm": "Byte-level BPE",
+    "vocab_size": 8192,
+    "min_frequency": 2,
+    "initial_alphabet_size": 256,
+    "pre_tokenizer": "ByteLevel",
+    "decoder": "ByteLevel",
+    "add_prefix_space": false,
+    "use_regex": true,
+    "normalizer": null,
+    "special_tokens": [
+      "<|endoftext|>"
+    ],
+    "unk_token": null,
+    "post_processor": null,
+    "training_batch_documents": 128,
+    "rayon_threads": 12,
+    "actual_vocab_size": 8192,
+    "merges": 7935,
+    "special_token_id": 0,
+    "ordinary_text_encode_special_tokens": true
+  },
+  "training_seconds": 1.7086128810187802,
+  "training_command_seconds": 2.1277044840389863,
+  "python": "3.11.9",
+  "pyarrow": "25.0.1",
+  "tokenizers": "0.21.4",
+  "sha256": {
+    "config.json": "ccf98404858c04a025218694d97db9132920ad445cc4c01a6127ff0672132948",
+    "merges.txt": "9ff41b2f4b7fea7e204ff3a750d8bea70d1b97e231faec2b115d5a2dd4fbbfae",
+    "tokenizer.json": "9ca5a4fac0c1000757674925b54606a1751bd0f574f86eeced009956816949a4",
+    "vocab.json": "baa9dfd8c1f9ed9da5ab4938f796e2ff03d4a344ab3f41017330cb9c5922240a"
+  },
+  "pre_save_reload_examples_passed": 12
+}

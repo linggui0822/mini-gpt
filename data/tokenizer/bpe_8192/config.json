@@ -1,0 +1,22 @@
+{
+  "algorithm": "Byte-level BPE",
+  "vocab_size": 8192,
+  "min_frequency": 2,
+  "initial_alphabet_size": 256,
+  "pre_tokenizer": "ByteLevel",
+  "decoder": "ByteLevel",
+  "add_prefix_space": false,
+  "use_regex": true,
+  "normalizer": null,
+  "special_tokens": [
+    "<|endoftext|>"
+  ],
+  "unk_token": null,
+  "post_processor": null,
+  "training_batch_documents": 128,
+  "rayon_threads": 12,
+  "actual_vocab_size": 8192,
+  "merges": 7935,
+  "special_token_id": 0,
+  "ordinary_text_encode_special_tokens": true
+}

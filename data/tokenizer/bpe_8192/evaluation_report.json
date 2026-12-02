@@ -1,0 +1,1878 @@
+{
+  "tokenizer_sha256": "9ca5a4fac0c1000757674925b54606a1751bd0f574f86eeced009956816949a4",
+  "tests": {
+    "tokenizer.tests.test_tokenizer.BaselineTests.test_document_boundary": "passed",
+    "tokenizer.tests.test_tokenizer.BaselineTests.test_round_trip": "passed",
+    "tokenizer.tests.test_tokenizer.BaselineTests.test_serialization": "passed",
+    "tokenizer.tests.test_tokenizer.BaselineTests.test_vocabulary_and_exports": "passed"
+  },
+  "inspection": {
+    "vocab_size": 8192,
+    "special_token": {
+      "<|endoftext|>": 0
+    },
+    "byte_alphabet": [
+      {
+        "byte": 0,
+        "symbol": "Ā",
+        "id": 189
+      },
+      {
+        "byte": 1,
+        "symbol": "ā",
+        "id": 190
+      },
+      {
+        "byte": 2,
+        "symbol": "Ă",
+        "id": 191
+      },
+      {
+        "byte": 3,
+        "symbol": "ă",
+        "id": 192
+      },
+      {
+        "byte": 4,
+        "symbol": "Ą",
+        "id": 193
+      },
+      {
+        "byte": 5,
+        "symbol": "ą",
+        "id": 194
+      },
+      {
+        "byte": 6,
+        "symbol": "Ć",
+        "id": 195
+      },
+      {
+        "byte": 7,
+        "symbol": "ć",
+        "id": 196
+      },
+      {
+        "byte": 8,
+        "symbol": "Ĉ",
+        "id": 197
+      },
+      {
+        "byte": 9,
+        "symbol": "ĉ",
+        "id": 198
+      },
+      {
+        "byte": 10,
+        "symbol": "Ċ",
+        "id": 199
+      },
+      {
+        "byte": 11,
+        "symbol": "ċ",
+        "id": 200
+      },
+      {
+        "byte": 12,
+        "symbol": "Č",
+        "id": 201
+      },
+      {
+        "byte": 13,
+        "symbol": "č",
+        "id": 202
+      },
+      {
+        "byte": 14,
+        "symbol": "Ď",
+        "id": 203
+      },
+      {
+        "byte": 15,
+        "symbol": "ď",
+        "id": 204
+      },
+      {
+        "byte": 16,
+        "symbol": "Đ",
+        "id": 205
+      },
+      {
+        "byte": 17,
+        "symbol": "đ",
+        "id": 206
+      },
+      {
+        "byte": 18,
+        "symbol": "Ē",
+        "id": 207
+      },
+      {
+        "byte": 19,
+        "symbol": "ē",
+        "id": 208
+      },
+      {
+        "byte": 20,
+        "symbol": "Ĕ",
+        "id": 209
+      },
+      {
+        "byte": 21,
+        "symbol": "ĕ",
+        "id": 210
+      },
+      {
+        "byte": 22,
+        "symbol": "Ė",
+        "id": 211
+      },
+      {
+        "byte": 23,
+        "symbol": "ė",
+        "id": 212
+      },
+      {
+        "byte": 24,
+        "symbol": "Ę",
+        "id": 213
+      },
+      {
+        "byte": 25,
+        "symbol": "ę",
+        "id": 214
+      },
+      {
+        "byte": 26,
+        "symbol": "Ě",
+        "id": 215
+      },
+      {
+        "byte": 27,
+        "symbol": "ě",
+        "id": 216
+      },
+      {
+        "byte": 28,
+        "symbol": "Ĝ",
+        "id": 217
+      },
+      {
+        "byte": 29,
+        "symbol": "ĝ",
+        "id": 218
+      },
+      {
+        "byte": 30,
+        "symbol": "Ğ",
+        "id": 219
+      },
+      {
+        "byte": 31,
+        "symbol": "ğ",
+        "id": 220
+      },
+      {
+        "byte": 32,
+        "symbol": "Ġ",
+        "id": 221
+      },
+      {
+        "byte": 33,
+        "symbol": "!",
+        "id": 1
+      },
+      {
+        "byte": 34,
+        "symbol": "\"",
+        "id": 2
+      },
+      {
+        "byte": 35,
+        "symbol": "#",
+        "id": 3
+      },
+      {
+        "byte": 36,
+        "symbol": "$",
+        "id": 4
+      },
+      {
+        "byte": 37,
+        "symbol": "%",
+        "id": 5
+      },
+      {
+        "byte": 38,
+        "symbol": "&",
+        "id": 6
+      },
+      {
+        "byte": 39,
+        "symbol": "'",
+        "id": 7
+      },
+      {
+        "byte": 40,
+        "symbol": "(",
+        "id": 8
+      },
+      {
+        "byte": 41,
+        "symbol": ")",
+        "id": 9
+      },
+      {
+        "byte": 42,
+        "symbol": "*",
+        "id": 10
+      },
+      {
+        "byte": 43,
+        "symbol": "+",
+        "id": 11
+      },
+      {
+        "byte": 44,
+        "symbol": ",",
+        "id": 12
+      },
+      {
+        "byte": 45,
+        "symbol": "-",
+        "id": 13
+      },
+      {
+        "byte": 46,
+        "symbol": ".",
+        "id": 14
+      },
+      {
+        "byte": 47,
+        "symbol": "/",
+        "id": 15
+      },
+      {
+        "byte": 48,
+        "symbol": "0",
+        "id": 16
+      },
+      {
+        "byte": 49,
+        "symbol": "1",
+        "id": 17
+      },
+      {
+        "byte": 50,
+        "symbol": "2",
+        "id": 18
+      },
+      {
+        "byte": 51,
+        "symbol": "3",
+        "id": 19
+      },
+      {
+        "byte": 52,
+        "symbol": "4",
+        "id": 20
+      },
+      {
+        "byte": 53,
+        "symbol": "5",
+        "id": 21
+      },
+      {
+        "byte": 54,
+        "symbol": "6",
+        "id": 22
+      },
+      {
+        "byte": 55,
+        "symbol": "7",
+        "id": 23
+      },
+      {
+        "byte": 56,
+        "symbol": "8",
+        "id": 24
+      },
+      {
+        "byte": 57,
+        "symbol": "9",
+        "id": 25
+      },
+      {
+        "byte": 58,
+        "symbol": ":",
+        "id": 26
+      },
+      {
+        "byte": 59,
+        "symbol": ";",
+        "id": 27
+      },
+      {
+        "byte": 60,
+        "symbol": "<",
+        "id": 28
+      },
+      {
+        "byte": 61,
+        "symbol": "=",
+        "id": 29
+      },
+      {
+        "byte": 62,
+        "symbol": ">",
+        "id": 30
+      },
+      {
+        "byte": 63,
+        "symbol": "?",
+        "id": 31
+      },
+      {
+        "byte": 64,
+        "symbol": "@",
+        "id": 32
+      },
+      {
+        "byte": 65,
+        "symbol": "A",
+        "id": 33
+      },
+      {
+        "byte": 66,
+        "symbol": "B",
+        "id": 34
+      },
+      {
+        "byte": 67,
+        "symbol": "C",
+        "id": 35
+      },
+      {
+        "byte": 68,
+        "symbol": "D",
+        "id": 36
+      },
+      {
+        "byte": 69,
+        "symbol": "E",
+        "id": 37
+      },
+      {
+        "byte": 70,
+        "symbol": "F",
+        "id": 38
+      },
+      {
+        "byte": 71,
+        "symbol": "G",
+        "id": 39
+      },
+      {
+        "byte": 72,
+        "symbol": "H",
+        "id": 40
+      },
+      {
+        "byte": 73,
+        "symbol": "I",
+        "id": 41
+      },
+      {
+        "byte": 74,
+        "symbol": "J",
+        "id": 42
+      },
+      {
+        "byte": 75,
+        "symbol": "K",
+        "id": 43
+      },
+      {
+        "byte": 76,
+        "symbol": "L",
+        "id": 44
+      },
+      {
+        "byte": 77,
+        "symbol": "M",
+        "id": 45
+      },
+      {
+        "byte": 78,
+        "symbol": "N",
+        "id": 46
+      },
+      {
+        "byte": 79,
+        "symbol": "O",
+        "id": 47
+      },
+      {
+        "byte": 80,
+        "symbol": "P",
+        "id": 48
+      },
+      {
+        "byte": 81,
+        "symbol": "Q",
+        "id": 49
+      },
+      {
+        "byte": 82,
+        "symbol": "R",
+        "id": 50
+      },
+      {
+        "byte": 83,
+        "symbol": "S",
+        "id": 51
+      },
+      {
+        "byte": 84,
+        "symbol": "T",
+        "id": 52
+      },
+      {
+        "byte": 85,
+        "symbol": "U",
+        "id": 53
+      },
+      {
+        "byte": 86,
+        "symbol": "V",
+        "id": 54
+      },
+      {
+        "byte": 87,
+        "symbol": "W",
+        "id": 55
+      },
+      {
+        "byte": 88,
+        "symbol": "X",
+        "id": 56
+      },
+      {
+        "byte": 89,
+        "symbol": "Y",
+        "id": 57
+      },
+      {
+        "byte": 90,
+        "symbol": "Z",
+        "id": 58
+      },
+      {
+        "byte": 91,
+        "symbol": "[",
+        "id": 59
+      },
+      {
+        "byte": 92,
+        "symbol": "\\",
+        "id": 60
+      },
+      {
+        "byte": 93,
+        "symbol": "]",
+        "id": 61
+      },
+      {
+        "byte": 94,
+        "symbol": "^",
+        "id": 62
+      },
+      {
+        "byte": 95,
+        "symbol": "_",
+        "id": 63
+      },
+      {
+        "byte": 96,
+        "symbol": "`",
+        "id": 64
+      },
+      {
+        "byte": 97,
+        "symbol": "a",
+        "id": 65
+      },
+      {
+        "byte": 98,
+        "symbol": "b",
+        "id": 66
+      },
+      {
+        "byte": 99,
+        "symbol": "c",
+        "id": 67
+      },
+      {
+        "byte": 100,
+        "symbol": "d",
+        "id": 68
+      },
+      {
+        "byte": 101,
+        "symbol": "e",
+        "id": 69
+      },
+      {
+        "byte": 102,
+        "symbol": "f",
+        "id": 70
+      },
+      {
+        "byte": 103,
+        "symbol": "g",
+        "id": 71
+      },
+      {
+        "byte": 104,
+        "symbol": "h",
+        "id": 72
+      },
+      {
+        "byte": 105,
+        "symbol": "i",
+        "id": 73
+      },
+      {
+        "byte": 106,
+        "symbol": "j",
+        "id": 74
+      },
+      {
+        "byte": 107,
+        "symbol": "k",
+        "id": 75
+      },
+      {
+        "byte": 108,
+        "symbol": "l",
+        "id": 76
+      },
+      {
+        "byte": 109,
+        "symbol": "m",
+        "id": 77
+      },
+      {
+        "byte": 110,
+        "symbol": "n",
+        "id": 78
+      },
+      {
+        "byte": 111,
+        "symbol": "o",
+        "id": 79
+      },
+      {
+        "byte": 112,
+        "symbol": "p",
+        "id": 80
+      },
+      {
+        "byte": 113,
+        "symbol": "q",
+        "id": 81
+      },
+      {
+        "byte": 114,
+        "symbol": "r",
+        "id": 82
+      },
+      {
+        "byte": 115,
+        "symbol": "s",
+        "id": 83
+      },
+      {
+        "byte": 116,
+        "symbol": "t",
+        "id": 84
+      },
+      {
+        "byte": 117,
+        "symbol": "u",
+        "id": 85
+      },
+      {
+        "byte": 118,
+        "symbol": "v",
+        "id": 86
+      },
+      {
+        "byte": 119,
+        "symbol": "w",
+        "id": 87
+      },
+      {
+        "byte": 120,
+        "symbol": "x",
+        "id": 88
+      },
+      {
+        "byte": 121,
+        "symbol": "y",
+        "id": 89
+      },
+      {
+        "byte": 122,
+        "symbol": "z",
+        "id": 90
+      },
+      {
+        "byte": 123,
+        "symbol": "{",
+        "id": 91
+      },
+      {
+        "byte": 124,
+        "symbol": "|",
+        "id": 92
+      },
+      {
+        "byte": 125,
+        "symbol": "}",
+        "id": 93
+      },
+      {
+        "byte": 126,
+        "symbol": "~",
+        "id": 94
+      },
+      {
+        "byte": 127,
+        "symbol": "ġ",
+        "id": 222
+      },
+      {
+        "byte": 128,
+        "symbol": "Ģ",
+        "id": 223
+      },
+      {
+        "byte": 129,
+        "symbol": "ģ",
+        "id": 224
+      },
+      {
+        "byte": 130,
+        "symbol": "Ĥ",
+        "id": 225
+      },
+      {
+        "byte": 131,
+        "symbol": "ĥ",
+        "id": 226
+      },
+      {
+        "byte": 132,
+        "symbol": "Ħ",
+        "id": 227
+      },
+      {
+        "byte": 133,
+        "symbol": "ħ",
+        "id": 228
+      },
+      {
+        "byte": 134,
+        "symbol": "Ĩ",
+        "id": 229
+      },
+      {
+        "byte": 135,
+        "symbol": "ĩ",
+        "id": 230
+      },
+      {
+        "byte": 136,
+        "symbol": "Ī",
+        "id": 231
+      },
+      {
+        "byte": 137,
+        "symbol": "ī",
+        "id": 232
+      },
+      {
+        "byte": 138,
+        "symbol": "Ĭ",
+        "id": 233
+      },
+      {
+        "byte": 139,
+        "symbol": "ĭ",
+        "id": 234
+      },
+      {
+        "byte": 140,
+        "symbol": "Į",
+        "id": 235
+      },
+      {
+        "byte": 141,
+        "symbol": "į",
+        "id": 236
+      },
+      {
+        "byte": 142,
+        "symbol": "İ",
+        "id": 237
+      },
+      {
+        "byte": 143,
+        "symbol": "ı",
+        "id": 238
+      },
+      {
+        "byte": 144,
+        "symbol": "Ĳ",
+        "id": 239
+      },
+      {
+        "byte": 145,
+        "symbol": "ĳ",
+        "id": 240
+      },
+      {
+        "byte": 146,
+        "symbol": "Ĵ",
+        "id": 241
+      },
+      {
+        "byte": 147,
+        "symbol": "ĵ",
+        "id": 242
+      },
+      {
+        "byte": 148,
+        "symbol": "Ķ",
+        "id": 243
+      },
+      {
+        "byte": 149,
+        "symbol": "ķ",
+        "id": 244
+      },
+      {
+        "byte": 150,
+        "symbol": "ĸ",
+        "id": 245
+      },
+      {
+        "byte": 151,
+        "symbol": "Ĺ",
+        "id": 246
+      },
+      {
+        "byte": 152,
+        "symbol": "ĺ",
+        "id": 247
+      },
+      {
+        "byte": 153,
+        "symbol": "Ļ",
+        "id": 248
+      },
+      {
+        "byte": 154,
+        "symbol": "ļ",
+        "id": 249
+      },
+      {
+        "byte": 155,
+        "symbol": "Ľ",
+        "id": 250
+      },
+      {
+        "byte": 156,
+        "symbol": "ľ",
+        "id": 251
+      },
+      {
+        "byte": 157,
+        "symbol": "Ŀ",
+        "id": 252
+      },
+      {
+        "byte": 158,
+        "symbol": "ŀ",
+        "id": 253
+      },
+      {
+        "byte": 159,
+        "symbol": "Ł",
+        "id": 254
+      },
+      {
+        "byte": 160,
+        "symbol": "ł",
+        "id": 255
+      },
+      {
+        "byte": 161,
+        "symbol": "¡",
+        "id": 95
+      },
+      {
+        "byte": 162,
+        "symbol": "¢",
+        "id": 96
+      },
+      {
+        "byte": 163,
+        "symbol": "£",
+        "id": 97
+      },
+      {
+        "byte": 164,
+        "symbol": "¤",
+        "id": 98
+      },
+      {
+        "byte": 165,
+        "symbol": "¥",
+        "id": 99
+      },
+      {
+        "byte": 166,
+        "symbol": "¦",
+        "id": 100
+      },
+      {
+        "byte": 167,
+        "symbol": "§",
+        "id": 101
+      },
+      {
+        "byte": 168,
+        "symbol": "¨",
+        "id": 102
+      },
+      {
+        "byte": 169,
+        "symbol": "©",
+        "id": 103
+      },
+      {
+        "byte": 170,
+        "symbol": "ª",
+        "id": 104
+      },
+      {
+        "byte": 171,
+        "symbol": "«",
+        "id": 105
+      },
+      {
+        "byte": 172,
+        "symbol": "¬",
+        "id": 106
+      },
+      {
+        "byte": 173,
+        "symbol": "Ń",
+        "id": 256
+      },
+      {
+        "byte": 174,
+        "symbol": "®",
+        "id": 107
+      },
+      {
+        "byte": 175,
+        "symbol": "¯",
+        "id": 108
+      },
+      {
+        "byte": 176,
+        "symbol": "°",
+        "id": 109
+      },
+      {
+        "byte": 177,
+        "symbol": "±",
+        "id": 110
+      },
+      {
+        "byte": 178,
+        "symbol": "²",
+        "id": 111
+      },
+      {
+        "byte": 179,
+        "symbol": "³",
+        "id": 112
+      },
+      {
+        "byte": 180,
+        "symbol": "´",
+        "id": 113
+      },
+      {
+        "byte": 181,
+        "symbol": "µ",
+        "id": 114
+      },
+      {
+        "byte": 182,
+        "symbol": "¶",
+        "id": 115
+      },
+      {
+        "byte": 183,
+        "symbol": "·",
+        "id": 116
+      },
+      {
+        "byte": 184,
+        "symbol": "¸",
+        "id": 117
+      },
+      {
+        "byte": 185,
+        "symbol": "¹",
+        "id": 118
+      },
+      {
+        "byte": 186,
+        "symbol": "º",
+        "id": 119
+      },
+      {
+        "byte": 187,
+        "symbol": "»",
+        "id": 120
+      },
+      {
+        "byte": 188,
+        "symbol": "¼",
+        "id": 121
+      },
+      {
+        "byte": 189,
+        "symbol": "½",
+        "id": 122
+      },
+      {
+        "byte": 190,
+        "symbol": "¾",
+        "id": 123
+      },
+      {
+        "byte": 191,
+        "symbol": "¿",
+        "id": 124
+      },
+      {
+        "byte": 192,
+        "symbol": "À",
+        "id": 125
+      },
+      {
+        "byte": 193,
+        "symbol": "Á",
+        "id": 126
+      },
+      {
+        "byte": 194,
+        "symbol": "Â",
+        "id": 127
+      },
+      {
+        "byte": 195,
+        "symbol": "Ã",
+        "id": 128
+      },
+      {
+        "byte": 196,
+        "symbol": "Ä",
+        "id": 129
+      },
+      {
+        "byte": 197,
+        "symbol": "Å",
+        "id": 130
+      },
+      {
+        "byte": 198,
+        "symbol": "Æ",
+        "id": 131
+      },
+      {
+        "byte": 199,
+        "symbol": "Ç",
+        "id": 132
+      },
+      {
+        "byte": 200,
+        "symbol": "È",
+        "id": 133
+      },
+      {
+        "byte": 201,
+        "symbol": "É",
+        "id": 134
+      },
+      {
+        "byte": 202,
+        "symbol": "Ê",
+        "id": 135
+      },
+      {
+        "byte": 203,
+        "symbol": "Ë",
+        "id": 136
+      },
+      {
+        "byte": 204,
+        "symbol": "Ì",
+        "id": 137
+      },
+      {
+        "byte": 205,
+        "symbol": "Í",
+        "id": 138
+      },
+      {
+        "byte": 206,
+        "symbol": "Î",
+        "id": 139
+      },
+      {
+        "byte": 207,
+        "symbol": "Ï",
+        "id": 140
+      },
+      {
+        "byte": 208,
+        "symbol": "Ð",
+        "id": 141
+      },
+      {
+        "byte": 209,
+        "symbol": "Ñ",
+        "id": 142
+      },
+      {
+        "byte": 210,
+        "symbol": "Ò",
+        "id": 143
+      },
+      {
+        "byte": 211,
+        "symbol": "Ó",
+        "id": 144
+      },
+      {
+        "byte": 212,
+        "symbol": "Ô",
+        "id": 145
+      },
+      {
+        "byte": 213,
+        "symbol": "Õ",
+        "id": 146
+      },
+      {
+        "byte": 214,
+        "symbol": "Ö",
+        "id": 147
+      },
+      {
+        "byte": 215,
+        "symbol": "×",
+        "id": 148
+      },
+      {
+        "byte": 216,
+        "symbol": "Ø",
+        "id": 149
+      },
+      {
+        "byte": 217,
+        "symbol": "Ù",
+        "id": 150
+      },
+      {
+        "byte": 218,
+        "symbol": "Ú",
+        "id": 151
+      },
+      {
+        "byte": 219,
+        "symbol": "Û",
+        "id": 152
+      },
+      {
+        "byte": 220,
+        "symbol": "Ü",
+        "id": 153
+      },
+      {
+        "byte": 221,
+        "symbol": "Ý",
+        "id": 154
+      },
+      {
+        "byte": 222,
+        "symbol": "Þ",
+        "id": 155
+      },
+      {
+        "byte": 223,
+        "symbol": "ß",
+        "id": 156
+      },
+      {
+        "byte": 224,
+        "symbol": "à",
+        "id": 157
+      },
+      {
+        "byte": 225,
+        "symbol": "á",
+        "id": 158
+      },
+      {
+        "byte": 226,
+        "symbol": "â",
+        "id": 159
+      },
+      {
+        "byte": 227,
+        "symbol": "ã",
+        "id": 160
+      },
+      {
+        "byte": 228,
+        "symbol": "ä",
+        "id": 161
+      },
+      {
+        "byte": 229,
+        "symbol": "å",
+        "id": 162
+      },
+      {
+        "byte": 230,
+        "symbol": "æ",
+        "id": 163
+      },
+      {
+        "byte": 231,
+        "symbol": "ç",
+        "id": 164
+      },
+      {
+        "byte": 232,
+        "symbol": "è",
+        "id": 165
+      },
+      {
+        "byte": 233,
+        "symbol": "é",
+        "id": 166
+      },
+      {
+        "byte": 234,
+        "symbol": "ê",
+        "id": 167
+      },
+      {
+        "byte": 235,
+        "symbol": "ë",
+        "id": 168
+      },
+      {
+        "byte": 236,
+        "symbol": "ì",
+        "id": 169
+      },
+      {
+        "byte": 237,
+        "symbol": "í",
+        "id": 170
+      },
+      {
+        "byte": 238,
+        "symbol": "î",
+        "id": 171
+      },
+      {
+        "byte": 239,
+        "symbol": "ï",
+        "id": 172
+      },
+      {
+        "byte": 240,
+        "symbol": "ð",
+        "id": 173
+      },
+      {
+        "byte": 241,
+        "symbol": "ñ",
+        "id": 174
+      },
+      {
+        "byte": 242,
+        "symbol": "ò",
+        "id": 175
+      },
+      {
+        "byte": 243,
+        "symbol": "ó",
+        "id": 176
+      },
+      {
+        "byte": 244,
+        "symbol": "ô",
+        "id": 177
+      },
+      {
+        "byte": 245,
+        "symbol": "õ",
+        "id": 178
+      },
+      {
+        "byte": 246,
+        "symbol": "ö",
+        "id": 179
+      },
+      {
+        "byte": 247,
+        "symbol": "÷",
+        "id": 180
+      },
+      {
+        "byte": 248,
+        "symbol": "ø",
+        "id": 181
+      },
+      {
+        "byte": 249,
+        "symbol": "ù",
+        "id": 182
+      },
+      {
+        "byte": 250,
+        "symbol": "ú",
+        "id": 183
+      },
+      {
+        "byte": 251,
+        "symbol": "û",
+        "id": 184
+      },
+      {
+        "byte": 252,
+        "symbol": "ü",
+        "id": 185
+      },
+      {
+        "byte": 253,
+        "symbol": "ý",
+        "id": 186
+      },
+      {
+        "byte": 254,
+        "symbol": "þ",
+        "id": 187
+      },
+      {
+        "byte": 255,
+        "symbol": "ÿ",
+        "id": 188
+      }
+    ],
+    "first_30_merges": [
+      [
+        "Ġ",
+        "t"
+      ],
+      [
+        "Ġ",
+        "a"
+      ],
+      [
+        "i",
+        "n"
+      ],
+      [
+        "h",
+        "e"
+      ],
+      [
+        "r",
+        "e"
+      ],
+      [
+        "o",
+        "n"
+      ],
+      [
+        "Ġt",
+        "he"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "Ġ",
+        "s"
+      ],
+      [
+        "Ġ",
+        "w"
+      ],
+      [
+        "a",
+        "t"
+      ],
+      [
+        "Ġ",
+        "o"
+      ],
+      [
+        "n",
+        "d"
+      ],
+      [
+        "Ġ",
+        "c"
+      ],
+      [
+        "i",
+        "t"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "e",
+        "s"
+      ],
+      [
+        "e",
+        "n"
+      ],
+      [
+        "o",
+        "u"
+      ],
+      [
+        "i",
+        "s"
+      ],
+      [
+        "Ġ",
+        "f"
+      ],
+      [
+        "in",
+        "g"
+      ],
+      [
+        "Ġ",
+        "b"
+      ],
+      [
+        "Ġ",
+        "p"
+      ],
+      [
+        "a",
+        "n"
+      ],
+      [
+        "e",
+        "d"
+      ],
+      [
+        "a",
+        "l"
+      ],
+      [
+        "Ġt",
+        "o"
+      ],
+      [
+        "Ġ",
+        "m"
+      ],
+      [
+        "a",
+        "r"
+      ]
+    ],
+    "examples": [
+      {
+        "text": "Hello, world!",
+        "tokens": [
+          "H",
+          "ell",
+          "o",
+          ",",
+          "Ġworld",
+          "!"
+        ],
+        "ids": [
+          40,
+          872,
+          79,
+          12,
+          949,
+          1
+        ],
+        "decoded": "Hello, world!"
+      },
+      {
+        "text": "antidisestablishmentarianism quokka",
+        "tokens": [
+          "ant",
+          "id",
+          "is",
+          "est",
+          "ab",
+          "lish",
+          "ment",
+          "arian",
+          "ism",
+          "Ġqu",
+          "ok",
+          "ka"
+        ],
+        "ids": [
+          404,
+          321,
+          276,
+          382,
+          393,
+          1612,
+          380,
+          6427,
+          1205,
+          590,
+          1370,
+          5149
+        ],
+        "decoded": "antidisestablishmentarianism quokka"
+      },
+      {
+        "text": "AI, GPU and transformer",
+        "tokens": [
+          "A",
+          "I",
+          ",",
+          "ĠG",
+          "P",
+          "U",
+          "Ġand",
+          "Ġtransform",
+          "er"
+        ],
+        "ids": [
+          33,
+          41,
+          12,
+          418,
+          48,
+          53,
+          287,
+          5092,
+          264
+        ],
+        "decoded": "AI, GPU and transformer"
+      },
+      {
+        "text": "f(x) = x² + π",
+        "tokens": [
+          "f",
+          "(",
+          "x",
+          ")",
+          "Ġ=",
+          "Ġx",
+          "Â",
+          "²",
+          "Ġ+",
+          "Ġ",
+          "Ï",
+          "Ģ"
+        ],
+        "ids": [
+          70,
+          8,
+          88,
+          9,
+          4608,
+          2600,
+          127,
+          111,
+          3812,
+          221,
+          140,
+          223
+        ],
+        "decoded": "f(x) = x² + π"
+      },
+      {
+        "text": "def f(x):\n\treturn x + 1",
+        "tokens": [
+          "de",
+          "f",
+          "Ġf",
+          "(",
+          "x",
+          "):",
+          "Ċ",
+          "ĉ",
+          "ret",
+          "urn",
+          "Ġx",
+          "Ġ+",
+          "Ġ1"
+        ],
+        "ids": [
+          2091,
+          70,
+          277,
+          8,
+          88,
+          3551,
+          199,
+          198,
+          1511,
+          796,
+          2600,
+          3812,
+          390
+        ],
+        "decoded": "def f(x):\n\treturn x + 1"
+      },
+      {
+        "text": "你好，世界",
+        "tokens": [
+          "ä",
+          "½",
+          "ł",
+          "å",
+          "¥",
+          "½",
+          "ï",
+          "¼",
+          "Į",
+          "ä",
+          "¸",
+          "ĸ",
+          "ç",
+          "ķ",
+          "Į"
+        ],
+        "ids": [
+          161,
+          122,
+          255,
+          162,
+          99,
+          122,
+          172,
+          121,
+          235,
+          161,
+          117,
+          245,
+          164,
+          244,
+          235
+        ],
+        "decoded": "你好，世界"
+      },
+      {
+        "text": "🙂🚀",
+        "tokens": [
+          "ðŁ",
+          "Ļ",
+          "Ĥ",
+          "ðŁ",
+          "ļ",
+          "Ģ"
+        ],
+        "ids": [
+          5676,
+          248,
+          225,
+          5676,
+          249,
+          223
+        ],
+        "decoded": "🙂🚀"
+      },
+      {
+        "text": "first line\r\nsecond line\n",
+        "tokens": [
+          "f",
+          "irst",
+          "Ġline",
+          "č",
+          "Ċ",
+          "sec",
+          "ond",
+          "Ġline",
+          "Ċ"
+        ],
+        "ids": [
+          70,
+          667,
+          1698,
+          202,
+          199,
+          3426,
+          629,
+          1698,
+          199
+        ],
+        "decoded": "first line\r\nsecond line\n"
+      },
+      {
+        "text": "  a  b\tc  ",
+        "tokens": [
+          "Ġ",
+          "Ġa",
+          "Ġ",
+          "Ġb",
+          "ĉ",
+          "c",
+          "Ġ",
+          "Ġ"
+        ],
+        "ids": [
+          221,
+          258,
+          221,
+          279,
+          198,
+          67,
+          221,
+          221
+        ],
+        "decoded": "  a  b\tc  "
+      },
+      {
+        "text": "literal <|endoftext|> here",
+        "tokens": [
+          "l",
+          "it",
+          "eral",
+          "Ġ<",
+          "|",
+          "end",
+          "of",
+          "text",
+          "|",
+          ">",
+          "Ġhere"
+        ],
+        "ids": [
+          76,
+          271,
+          2066,
+          7552,
+          92,
+          717,
+          1591,
+          4598,
+          92,
+          30,
+          933
+        ],
+        "decoded": "literal <|endoftext|> here"
+      },
+      {
+        "text": "é é",
+        "tokens": [
+          "Ã©",
+          "Ġe",
+          "Ì",
+          "ģ"
+        ],
+        "ids": [
+          2921,
+          303,
+          137,
+          224
+        ],
+        "decoded": "é é"
+      },
+      {
+        "text": "",
+        "tokens": [],
+        "ids": [],
+        "decoded": ""
+      }
+    ]
+  },
+  "metrics": {
+    "characters": "Unicode code points",
+    "ratios": "corpus totals, unweighted by dataset",
+    "tokens": "ordinary text, no boundary appended",
+    "percentiles": "nearest rank P95/P99; standard median",
+    "utilization": "distinct emitted IDs / entire vocabulary including reserved ID",
+    "unknown": "no UNK configured; emitted IDs range-checked and every document round-tripped",
+    "throughput": "tokens and UTF-8 bytes / encode_batch_fast wall time, excluding I/O, ID extraction and decoding",
+    "roundtrip": "exact Unicode string matches / documents"
+  },
+  "datasets": {
+    "Pilot": {
+      "documents": 14670,
+      "characters": 44334314,
+      "utf8_bytes": 44614274,
+      "fineweb_tokens": 10002001,
+      "actual_tokens": 11775017,
+      "expansion": 1.1772661290475777,
+      "characters_per_token": 3.7651167722305625,
+      "bytes_per_token": 3.7888925340829656,
+      "document_tokens": {
+        "min": 43,
+        "max": 24359,
+        "mean": 802.6596455351057,
+        "median": 482.0,
+        "p95": 2347,
+        "p99": 5720
+      },
+      "vocabulary_ids_used": 8129,
+      "vocabulary_utilization": 0.9923095703125,
+      "roundtrip_matches": 14670,
+      "roundtrip_accuracy": 1.0,
+      "unknown_token_rate": 0,
+      "literal_boundary_documents": 0,
+      "encoding_seconds": 1.4285492942435667,
+      "tokens_per_second": 8242639.611701329,
+      "utf8_bytes_per_second": 31230475.68591168,
+      "evaluation_seconds": 2.939432636019774
+    },
+    "Small": {
+      "documents": 143347,
+      "characters": 441987530,
+      "utf8_bytes": 444809842,
+      "fineweb_tokens": 100005086,
+      "actual_tokens": 117843036,
+      "expansion": 1.1783704280800278,
+      "characters_per_token": 3.750646156129243,
+      "bytes_per_token": 3.774595912481413,
+      "document_tokens": {
+        "min": 43,
+        "max": 143366,
+        "mean": 822.0823316846534,
+        "median": 480,
+        "p95": 2369,
+        "p99": 5900
+      },
+      "vocabulary_ids_used": 8137,
+      "vocabulary_utilization": 0.9932861328125,
+      "roundtrip_matches": 143347,
+      "roundtrip_accuracy": 1.0,
+      "unknown_token_rate": 0,
+      "literal_boundary_documents": 0,
+      "encoding_seconds": 15.34984234708827,
+      "tokens_per_second": 7677149.59771908,
+      "utf8_bytes_per_second": 28978137.49105876,
+      "evaluation_seconds": 32.385304947034456
+    },
+    "Base": {
+      "documents": 859011,
+      "characters": 2651253664,
+      "utf8_bytes": 2668327508,
+      "fineweb_tokens": 600001470,
+      "actual_tokens": 707421943,
+      "expansion": 1.1790336830341432,
+      "characters_per_token": 3.747768485603789,
+      "bytes_per_token": 3.7719037900977295,
+      "document_tokens": {
+        "min": 32,
+        "max": 150572,
+        "mean": 823.5307149733821,
+        "median": 481,
+        "p95": 2366,
+        "p99": 5895
+      },
+      "vocabulary_ids_used": 8142,
+      "vocabulary_utilization": 0.993896484375,
+      "roundtrip_matches": 859011,
+      "roundtrip_accuracy": 1.0,
+      "unknown_token_rate": 0,
+      "literal_boundary_documents": 0,
+      "encoding_seconds": 91.81009417411406,
+      "tokens_per_second": 7705274.124416031,
+      "utf8_bytes_per_second": 29063552.67362679,
+      "evaluation_seconds": 192.09795678500086
+    },
+    "Validation": {
+      "documents": 2793,
+      "characters": 8811838,
+      "utf8_bytes": 8868775,
+      "fineweb_tokens": 2000246,
+      "actual_tokens": 2354782,
+      "expansion": 1.1772461987175578,
+      "characters_per_token": 3.7421035153147937,
+      "bytes_per_token": 3.7662828236329307,
+      "document_tokens": {
+        "min": 60,
+        "max": 37374,
+        "mean": 843.1013247404225,
+        "median": 507,
+        "p95": 2411,
+        "p99": 5571
+      },
+      "vocabulary_ids_used": 8112,
+      "vocabulary_utilization": 0.990234375,
+      "roundtrip_matches": 2793,
+      "roundtrip_accuracy": 1.0,
+      "unknown_token_rate": 0,
+      "literal_boundary_documents": 0,
+      "encoding_seconds": 0.3099921108223498,
+      "tokens_per_second": 7596264.284769098,
+      "utf8_bytes_per_second": 28609679.699502144,
+      "evaluation_seconds": 0.8163407240062952
+    },
+    "Test": {
+      "documents": 2676,
+      "characters": 8787356,
+      "utf8_bytes": 8845245,
+      "fineweb_tokens": 2005196,
+      "actual_tokens": 2368041,
+      "expansion": 1.1809523857019464,
+      "characters_per_token": 3.7108124394805664,
+      "bytes_per_token": 3.7352583844620932,
+      "document_tokens": {
+        "min": 65,
+        "max": 65191,
+        "mean": 884.9181614349776,
+        "median": 492.5,
+        "p95": 2727,
+        "p99": 6413
+      },
+      "vocabulary_ids_used": 8106,
+      "vocabulary_utilization": 0.989501953125,
+      "roundtrip_matches": 2676,
+      "roundtrip_accuracy": 1.0,
+      "unknown_token_rate": 0,
+      "literal_boundary_documents": 0,
+      "encoding_seconds": 0.3196204099804163,
+      "tokens_per_second": 7408916.721385515,
+      "utf8_bytes_per_second": 27674218.303336646,
+      "evaluation_seconds": 0.7508626859635115
+    }
+  },
+  "evaluation_seconds": 229.18995457398705
+}
